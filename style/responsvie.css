@@ -1,0 +1,16 @@
+@media (max-width: 575.98px) { 
+    .offcanvas{
+        width: 75% !important;
+    }
+}
+
+@media (min-width: 575.98px) { 
+    .offcanvas{
+        width: 50% !important;
+    }
+}
+#footer{
+    height: 500px;
+    background-color: rgb(114, 134, 134);
+
+}

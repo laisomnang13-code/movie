@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+
+    <!-- link css bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    
+    <!-- link js bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- icon bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- link responsive css -->
+    <link rel="stylesheet" href="./style/responsvie.css">
+
+    <!-- link benner css -->
+    <link rel="stylesheet" href="./style/benner.css">
+
+    <!-- link card css -->
+    <link rel="stylesheet" href="./style/card.css">
+
+    <style>
+        .modal-dialog.w-100 {
+            max-width: 90% !important; /* ទទឹង 80% */
+        }
+    </style>
+</head>
+<body>
+    <!-- navbar -->
+     <header class="container-fluid sticky-top top-0 p-0 bg-dark shadow-sm">
+        <nav class="container navbar navbar-expand-lg align-items-center justify-content-between px-4 px-md-0">
+            <!-- logo -->
+            <a href="" class="navbar-brand fs-1 text-light">Movies</a>
+            <!-- button sidebar -->
+             <button class="btn btn-tranparent d-lg-none border-0 text-light" data-bs-toggle="offcanvas" data-bs-target="#opensidebar">
+                <i class="bi bi-list fs-2"></i>
+            </button>
+            <!-- menu -->
+            <div class="collapse navbar-collapse justify-content-end">
+                <ul class="navbar-nav align-items-center gap-5">
+                    <li><a href="" class="nav-link text-light fs-5">Home</a></li>
+                    <li><a href="" class="nav-link text-light fs-5">Schedule</a></li>
+                    <li><a href="" class="nav-link text-light fs-5">Movies</a></li>
+                    <li><a href="" class="nav-link text-light fs-5">News</a></li>
+                    <li>
+                        <i class="bi bi-search text-light fs-5 " style="cursor: pointer;"
+                        data-bs-toggle="modal" data-bs-target="#openSearch"
+                        ></i>
+                    </li>
+                    <button class="btn btn-danger px-4">Sign In</button>
+                </ul>
+            </div>
+        </nav>
+     </header>
+
+    <!-- modal Search -->
+    <div class="container-fluid">
+            <div class="modal fade mt-5 pt-1" id="openSearch" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog w-100 ">   
+                <div class="modal-content">
+                    <div class="modal-header py-4">
+                    <input type="text" class="form-control" placeholder="Enter Your Name Movies...">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                </div>
+                </div>
+            </div>
+    </div>
+        
+    <!-- open Sidebar -->
+    <div class="offcanvas offcanvas-start bg-danger" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="opensidebar" >
+            <div class="offcanvas-header border-bottom">
+                <h1 class="offcanvas-title text-light">Movie</h1>
+                <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="navbar-nav gap-3">
+                    <li><a href="" class="nav-link text-light fs-5">Home</a></li>
+                    <li><a href="" class="nav-link text-light fs-5">Schedule</a></li>
+                    <li><a href="" class="nav-link text-light fs-5">Movies</a></li>
+                    <li><a href="" class="nav-link text-light fs-5">News</a></li>
+                    <li>
+                        <i class="bi bi-search text-light fs-5 " style="cursor: pointer;"
+                        data-bs-toggle="modal" data-bs-target="#openSearch"
+                        ></i>
+                    </li>
+                    <button class="btn btn-danger px-4 mt-3">Sign In</button>
+                </ul>
+            </div>
+    </div>
+
+    <!-- main-content -->
+    <main class="container-fluid p-0 bg-black">
+        <!-- benner -->
+         <section class="w-100 benner" >
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="all film" role="tabpanel" aria-labelledby="all film" tabindex="0">...</div>
+                <div class="tab-pane fade" id="2D" role="tabpanel" aria-labelledby="2D" tabindex="0">...</div>
+                <div class="tab-pane fade" id="3D" role="tabpanel" aria-labelledby="3D" tabindex="0">...</div>
+                <div class="tab-pane fade" id="Imax" role="tabpanel" aria-labelledby="Imax" tabindex="0">...</div>
+                <div class="tab-pane fade" id="Imax3D" role="tabpanel" aria-labelledby="Imax3D" tabindex="0">...</div>
+            </div>
+            </div>
+            <div class="opacity"></div>
+            <div class="container d-flex flex-column justify-content-center ps-lg-5 pt-lg-5 h-100 position-absolute z-3">
+                   <div class="col-12 col-lg-6 pe-2  mt-lg-5 ps-md-5 pt-lg-5">
+                         <h1 class="text-light title_benner">Movie Title</h1>
+                        <p class="text-light my-4">Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+                            Est atque odio veniam ratione delectus perferendis natus quibusdam accusamus suscipit vero.</p>
+                        <button class=" btn btn-danger px-5">Book Now</button>
+                   </div>
+            </div>
+         </section>
+
+         <!-- title and search movie -->
+         <section class="w-100">
+
+                <div class="container p-0">
+
+                    <div class="row m-auto  border-bottom border-danger  align-items-center py-4 ">
+                        <!-- title  -->
+                        <div class="col-8 p-0 ">
+                            <h5 class="text-light m-0">OPENNING THIS WEEK</h5>
+                        </div>
+                        <!-- input search -->
+                        <div class="col-4 position-relative p-0">
+                            
+                            <input type="text" class="form-control shadow-none" placeholder="Search...">
+                            <i class="bi bi-search text-dark fs-6 position-absolute " 
+                            style="right: 16px; top: 8px;"></i>
+                        </div>
+                    </div>
+
+                    <!-- button item -->
+                   <!-- Nav tabs -->
+                    <ul class="nav nav-tabs justify-content-center gap-4 py-5" id="myTab" role="tablist">
+                        <li class="nav-item col-auto" role="presentation">
+                            <button class="nav-link btn btn-outline-danger text-light py-2 active" 
+                                id="all-films-tab" data-bs-toggle="tab" data-bs-target="#all-films" 
+                                type="button" role="tab" aria-controls="all-films" aria-selected="true" border-1 border-danger>
+                                All Films
+                            </button>
+                        </li>
+                        <li class="nav-item col-auto" role="presentation">
+                            <button class="nav-link btn btn-outline-danger text-light py-2" 
+                                id="two-d-tab" data-bs-toggle="tab" data-bs-target="#two-d" 
+                                type="button" role="tab" aria-controls="two-d" aria-selected="false">
+                                2 D
+                            </button>
+                        </li>
+                        <li class="nav-item col-auto" role="presentation">
+                            <button class="nav-link btn btn-outline-danger text-light py-2" 
+                                id="three-d-tab" data-bs-toggle="tab" data-bs-target="#three-d" 
+                                type="button" role="tab" aria-controls="three-d" aria-selected="false">
+                                3 D
+                            </button>
+                        </li>
+                        <li class="nav-item col-auto" role="presentation">
+                            <button class="nav-link btn btn-outline-danger text-light py-2" 
+                                id="imax-tab" data-bs-toggle="tab" data-bs-target="#imax" 
+                                type="button" role="tab" aria-controls="imax" aria-selected="false">
+                                IMAX
+                            </button>
+                        </li>
+                        <li class="nav-item col-auto" role="presentation">
+                            <button class="nav-link btn btn-outline-danger text-light py-2" 
+                                id="imax3d-tab" data-bs-toggle="tab" data-bs-target="#imax3d" 
+                                type="button" role="tab" aria-controls="imax3d" aria-selected="false">
+                                IMAX 3D
+                            </button>
+                        </li>
+                    </ul>
+
+                </div>
+                
+         </section>
+
+         <!-- movie card -->
+          <section class="w-100">
+                <div class="container p-0">
+
+                        <!-- Tab content -->
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="all-films" role="tabpanel" aria-labelledby="all-films-tab">All
+                              <!-- main-card -->
+                     <div class="row m-auto pb-5 p-0">
+                            <!-- card 1 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 2 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 3 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 4 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 5 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 6 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 7 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                             <!-- card 8 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                     </div>
+                        </div>
+                        <div class="tab-pane fade" id="two-d" role="tabpanel" aria-labelledby="two-d-tab">2D Content
+                              <!-- main-card -->
+                     <div class="row m-auto pb-5 p-0">
+                            <!-- card 1 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="https://webneel.com/sites/default/files/images/blog/2020/different-types-of-movie-posters.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 2 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="https://i.ytimg.com/vi/hTCfn_Bq-B0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBMrm78wxh3Fn-a7OhGJCI8B7jDXA" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 3 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/witch-horror-movie-poster-template-design-20d38a79d0aa7121310f2c4722694e3c_screen.jpg?ts=1664988683" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 4 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 5 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 6 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                            <!-- card 7 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                             <!-- card 8 -->
+                             <div class="col-12 col-md-6 col-lg-3 my-3" id="card-movie">
+                                    <div class="card h-100 bg-black border-1 border-white">
+                                        <div class="card-header h-75">
+                                            <img class="w-100 h-100 rounded-2 img-thumbnail"
+                                            src="./assets/images/all-1.jpg" alt="image1">
+                                        </div>
+                                        <div class="card-body h-25">
+                                             <h5 class="text-light">Venom</h5>
+                                             <p class="m-0 text-secondary">120 mn  |  Action</p>
+                                        </div>
+                                    </div>
+                             </div>
+                     </div>
+                        </div>
+                        <div class="tab-pane fade" id="three-d" role="tabpanel" aria-labelledby="three-d-tab">3D Content</div>
+                        <div class="tab-pane fade" id="imax" role="tabpanel" aria-labelledby="imax-tab">IMAX Content</div>
+                        <div class="tab-pane fade" id="imax3d" role="tabpanel" aria-labelledby="imax3d-tab">IMAX 3D Content</div>
+                    </div>
+
+                </div>
+          </section>
+
+    </main>
+    <!--footer-->
+    <footer class="container-fluid p-0" id="footer"  >
+        <div class="container bg-light" style="height: 80%;">
+
+        </div>
+        <h4 class="w-100 bg-success d-flex justify-content-center align-items-center text-light"
+        style="height: 20%;">@copy; copyright@2025 |All align resered by Me 
+        <span class="text-light ms-2">Lai Somnang</span>
+
+        </h4>
+    </footer>
+        
+
+</body>
+</html>
